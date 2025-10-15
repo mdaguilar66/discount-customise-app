@@ -1,0 +1,7 @@
+query RunInput {
+  discountNode {
+    metafield(namespace: "$app:discount-tag-function", key: "function-configuration") {
+      value
+    }
+  }
+}
